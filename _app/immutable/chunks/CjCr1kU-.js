@@ -1,0 +1,1 @@
+var e=e=>{switch(e){case`timeline`:return`timeline`;case`chronicle`:return`chronicle`;case`politicalMap`:case`physicalMap`:return`map`;case`globeLegacy`:return`globe`;case`calendar`:return`calendar`;case`astronomicalCalendar`:return`sky`;case`skyMap`:return`stars`;case`periodicTable`:return`table`;case`coral`:return`coral`;default:return`diagram`}};export{e as t};

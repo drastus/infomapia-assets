@@ -1,0 +1,1 @@
+var e=new URL(`../workers/astronomy.worker-TmSiCMmO.js`,import.meta.url).href;export{e as default};

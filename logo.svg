@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 64">
+	<!-- I: thick upright book -->
+	<rect x="8" y="10" width="12" height="44" fill="#1d5a9b"/>
+	<!-- M: three thinner books leaning right -->
+	<g fill="#9b1d30">
+		<polygon points="22.5,54 29.5,54 37.5,10 30.5,10"/>
+		<polygon points="32,54 39,54 47,10 40,10"/>
+		<polygon points="41.5,54 48.5,54 56.5,10 49.5,10"/>
+	</g>
+	<text x="68" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#1d5a9b">Info<tspan fill="#9b1d30">mapia</tspan></text>
+</svg>
