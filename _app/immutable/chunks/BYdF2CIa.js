@@ -1,0 +1,1 @@
+var e=new URL(`../workers/astronomy.worker-BNFYeb_t.js`,import.meta.url).href;export{e as default};
