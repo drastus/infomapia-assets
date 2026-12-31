@@ -1,1 +1,0 @@
-import"./BHgqwVMG.js";var e={},t=t=>{Object.assign(e,t)},n=(e,t)=>e.replace(/\{(\w+)\}/g,(e,n)=>n in t?String(t[n]):e),r=(t,r,i=`cardinal`)=>n(t[new Intl.PluralRules(e.locale,{type:i}).select(r)]??t.other,{n:r});export{e as i,r as n,t as r,n as t};
